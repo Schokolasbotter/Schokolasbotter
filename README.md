@@ -14,7 +14,7 @@ state observable, and give the people operating it controls they can trust.
 
 ### 🎣 Featured — Fish AI for *The Lakelings*
 
-My first professional role, at [Derailed Arts](https://www.laurentklein.net). I owned every
+My first professional role, at Derailed Arts. I owned every
 fish in the game end to end: movement, senses, decision-making, population control, and 3D
 navigation through a volume of water.
 
@@ -47,6 +47,6 @@ Where a project reimplements someone else's design, it says so.
 
 ### Links
 
-**[Portfolio](https://www.laurentklein.net)** · **[LinkedIn](https://www.linkedin.com/in/laurentkleingamedev/)** · **[itch.io](https://schokolasbotter.itch.io)** · **[Case studies](https://schokolasbotter.github.io/case-studies/)**
+**[Portfolio](https://schokolasbotter.github.io)** · **[LinkedIn](https://www.linkedin.com/in/laurentkleingamedev/)** · **[itch.io](https://schokolasbotter.itch.io)** · **[Case studies](https://schokolasbotter.github.io/case-studies/)**
 
 Open to gameplay and AI programming roles.
